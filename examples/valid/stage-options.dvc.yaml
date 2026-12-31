@@ -1,0 +1,13 @@
+stages:
+  prepare:
+    cmd: python prepare.py
+    wdir: scripts
+    always_changed: true
+    meta:
+      description: "准备数据 📊"
+      labels:
+        - données
+        - данные
+  train:
+    cmd: python train.py
+    frozen: true

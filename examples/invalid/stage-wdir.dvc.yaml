@@ -1,0 +1,5 @@
+stages:
+  prepare:
+    cmd: python prepare.py
+    wdir:
+      - scripts
