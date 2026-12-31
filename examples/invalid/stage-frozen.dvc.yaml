@@ -1,0 +1,4 @@
+stages:
+  prepare:
+    cmd: python prepare.py
+    frozen: 'false'
